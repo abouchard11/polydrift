@@ -1,6 +1,10 @@
-# polydrift
+<h1 align="center">polydrift</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23502961.svg)](https://doi.org/10.5281/zenodo.23502961)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.23502961"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23502961.svg" alt="DOI"></a>
+</p>
+
+<p align="center"><b>Does a forecast that diverges from the market predict convergence, net of fees?</b></p>
 
 Read-only measurement harness for Polymarket and Kalshi. It records prices over
 time and is built to answer one question: **does a forecast that diverges from
@@ -173,3 +177,7 @@ Deployed to Railway 2026-09-05 with a persistent volume (persistence verified
 across restart and rebuild). Pair matcher, review gate, fee model, and
 divergence report built the same day. The report needs time to accumulate
 paired observations; it says so rather than inventing a number.
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
